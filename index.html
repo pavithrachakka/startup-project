@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Startup Landing page</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <style>
+            *{
+                margin:0;padding:0;box-sizing:border-box;font-family:'Monteserrat',sans-serif;
+            }
+            body{background-color: #121212;color:white;}
+            nav{
+                position: sticky;
+                top:0;
+                z-index: 1000;
+                background-color: #ffc94a;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding:12px 40px;
+            }
+            nav .logo{color: #000; font-weight: 700;font-size: 18px;}
+            nav .links a{color:#000;text-decoration: none;margin-left: 20px;font-weight: 500;font-size: 14px;}
+            .intro{
+                display:flex;
+                justify-content: space-between;
+                align-items: center;
+                padding:60px 40px;
+                gap:40px;
+            }
+            .intro-left{flex:1}
+            .intro-left h1{font-size:32px;margin-bottom: 16px;color: white;}
+            .intro-left p{font-size:14px;line-height:1.6;color:#ccc;margin-bottom:24px;}
+            .intro-left button{
+                background: #ffc94a;border:none;padding:10px 28px;
+                border-radius: 20px;font-weight: 600;cursor:pointer;
+            }
+            .intro-right{flex:0 0 300px}
+            .intro-right img{width:687;max-width:300px;border-radius: 8px;height: 497;}
+            .contact{padding: 40px;}
+            .contact h2{color:#ffc94a;margin-bottom: 20px;font-size:28px;}
+            .contact-form{display:flex;flex-direction: column;gap:16px;}
+            .row input:first-child{flex:2;}
+            .row{
+                display:flex;
+                gap:16px;
+            }
+            .row input:last-child{flex:2;}
+            input{
+                background: transparent;
+                border:1px solid #ffc94a;
+                border-radius:20px;
+                padding:10px 16px;
+                color:white;
+                width:100%;
+            }
+            input::placeholder{
+                color:#ffc94a;
+                font-size:12px;
+            }
+            input:focus{
+                outline:none;
+            }
+            .submit-btn{
+                align-self:center;
+                background:#ffc94a;border:none;padding:10px 24px;
+                border-radius: 20px;font-weight:600;cursor:pointer;margin-top:10px;
+            }
+            .table-section{padding:40px;}
+            table{width:100%;border-collapse: collapse;border:1px solid #ffc94a;}
+            th,td{padding:12px;text-align:left;border-top:none;border-bottom: none;border-left: 1.5px solid #ffc94a;border-right: 1.5px solid #ffc94a;}
+            th{border:1px solid #ffc94a;font-weight: 500;}
+            tfoot td{background: #ffc94a;color:black;font-weight: 600;border:none;}
+
+            @media(max-width:768px){
+                .intro{flex-direction: column;text-align: center;}
+                .row{flex-direction: column;}
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="logo">Startup</div>
+            <div class="links">
+                <a href="#">Home</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Login</a>
+            </div>
+        </nav>
+
+        <section class="intro">
+            <div class="intro-left">
+                <h1>Startup Landing Page</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo sit dolores harum dolorem doloribus illum laudantium tempore distinctio similique ipsam deserunt expedita excepturi pariatur labore iure corrupti, voluptates libero consectetur.</p>
+                <button>Login</button>
+            </div>
+            <div class="intro-right">
+                <img src="jeff 1.png" alt="Jeff Bezons">
+            </div>
+        </section>
+
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email">
+                <div class="row">
+                    <input type="text" placeholder="Mobile Number">
+                    <input type="text" placeholder="City">
+                </div>
+                <button type="submit" class="submit-btn">Submit Form</button>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>SNO.</th>
+                        <th>Startup Name</th>
+                        <th>Startup Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1.</td>
+                        <td>WowIndia</td>
+                        <td>A startup with WOW Ideas.</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Lorem Ipsum</td>
+                        <td>Lorem Ipsum Text</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Lorem Ipsum</td>
+                        <td>Lorem Ipsum Text</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Lorem Ipsum</td>
+                        <td>Lorem Ipsum Text</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Lorem Ipsum</td>
+                        <td>Lorem Ipsum Text</td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td>Lorem Ipsum</td>
+                        <td>Lorem Ipsum Text</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>00.</td>
+                        <td>Final Footer</td>
+                        <td>Lorem Ipsum Text</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+    </body>
+</html>
